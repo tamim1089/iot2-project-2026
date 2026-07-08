@@ -115,6 +115,10 @@ Full wiring diagram and pin table are in `DEPLOYMENT_GUIDE.md`. If you don't hav
 - **Frontend:** React 18, Vite, Tailwind CSS, `@supabase/supabase-js`, deployed on Netlify
 - **Notifications:** SMTP (Gmail) for pre-class QR emails
 
+### Dashboard
+<img width="1919" height="937" alt="image" src="https://github.com/user-attachments/assets/35b04483-8e90-4ce2-8e20-1c88ef1aedfc" />
+
+
 ## Getting it running
 
 The short version — full detail (including the Supabase SQL order and Netlify env vars) is in `DEPLOYMENT_GUIDE.md`:
