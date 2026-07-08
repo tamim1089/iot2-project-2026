@@ -1,0 +1,37 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; }
+
+html, body, #root { height: 100%; }
+body {
+  margin: 0;
+  background: #FAFAF7;
+  color: #1C1917;
+  font-family: "IBM Plex Sans", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  font-feature-settings: "ss01", "calt", "liga";
+}
+
+.tnum { font-variant-numeric: tabular-nums; font-family: "IBM Plex Mono", monospace; }
+
+/* focus ring — single accent, no glow */
+*:focus-visible { outline: 2px solid #2A4858; outline-offset: 1px; }
+
+/* hairline helpers */
+.hair { border: 1px solid rgba(28,25,23,0.08); }
+.hair-b { border-bottom: 1px solid rgba(28,25,23,0.08); }
+.hair-r { border-right: 1px solid rgba(28,25,23,0.08); }
+
+/* subtle row hover */
+.row-hover:hover { background: rgba(28,25,23,0.025); }
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: rgba(28,25,23,0.15); border-radius: 0; }
+
+@keyframes pulse-dot { 0%,100% { opacity: 1; } 50% { opacity: 0.35; } }
+.live-dot { animation: pulse-dot 1.8s ease-in-out infinite; }
+
+@keyframes fadein { from { opacity: 0; transform: translateY(3px); } to { opacity: 1; transform: none; } }
+.fadein { animation: fadein 0.25s ease-out; }

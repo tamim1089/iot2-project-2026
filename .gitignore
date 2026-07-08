@@ -1,0 +1,23 @@
+# secrets — never commit
+PI/.env
+.env
+.env.local
+**/.env.local
+h
+# personal / biometric data
+PI/faces/
+PI/register_previews/
+PI/facetest_*.jpg
+PI/anomalies.log
+PI/CEN425_Attendance.xlsx
+PI/qrcodes/
+# python
+__pycache__/
+*.pyc
+*.bak
+# node / build / models
+FRONTEND/node_modules/
+FRONTEND/dist/
+FRONTEND/.env.local
+PI/*.onnx
+PI/pi.log
