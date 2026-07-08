@@ -169,6 +169,7 @@ Supabase is the live, realtime-synced source of truth that the teacher console r
 
 - [Ayman Hanoon](https://www.linkedin.com/in/ayman-hanoon/)
 - [Abdulrahman Tamim](https://www.linkedin.com/in/abdulrahman-tamim/)
+- Ali Aldhaheri
 
 ## References & further reading
 
@@ -240,4 +241,4 @@ Grouped by topic, for anyone who wants to go deeper on any single piece of this 
 
 ## License
 
-No license file is included — treat this as coursework/academic submission code unless you add one.
+MIT — see [LICENSE](LICENSE) for details.
